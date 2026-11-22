@@ -4,6 +4,8 @@
 
 核心原则：**先探查再行动，先验证再信任。**
 
+> 只覆盖 CLI 工具与 skills。DSH 自身的插件（组合包）不在此表，见 [`DSH_PLUGINS.md`](DSH_PLUGINS.md)。
+
 ---
 
 ## 快速安装

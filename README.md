@@ -10,9 +10,17 @@
 首次进入本仓库时，按以下顺序初始化：
 
 1. **安装远程依赖** — 阅读 [`REMOTE_DEPS.md`](REMOTE_DEPS.md)，按表格执行安装命令
-2. **验证** — 确认所有依赖版本正确、工具可正常调用
+2. **安装 DSH 插件** — 阅读 [`DSH_PLUGINS.md`](DSH_PLUGINS.md)，装齐清单里的插件（可选，不影响 skills 使用）
+3. **验证** — 确认依赖与插件都装好、工具可正常调用
 
 > 日常工作中如需新增远程工具或技能，参考 [`REMOTE_DEPS.md`](REMOTE_DEPS.md) 的安装流程和检查清单。
+
+## DSH 插件
+
+本机 DSH 的插件清单导出在 [`DSH_PLUGINS.md`](DSH_PLUGINS.md)（机器可读：[`dsh-plugins.json`](dsh-plugins.json)，含每个插件的安装地址与简介）。
+
+- **装插件**：把仓库地址交给新设备的 DSH agent，说「按 DSH_PLUGINS.md 把插件装齐」
+- **刷新清单**：在导出设备上跑 `node scripts/export-dsh-plugins.mjs`，然后提交变更（细节见该文档第七节）
 
 ## 本地技能
 
