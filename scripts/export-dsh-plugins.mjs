@@ -98,11 +98,31 @@ function cleanDescription(desc) {
   return String(desc).replace(/\s+/g, ' ').trim()
 }
 
-function deriveInstall(name, declared) {
+function githubFromDir(dir) {
+  try {
+    const pkg = readJson(path.join(dir, 'package.json'))
+    const repo = pkg && pkg.repository
+    const url = typeof repo === 'string' ? repo : repo && repo.url
+    const m = String(url || '').match(/github\.com[:/]+([^/]+)\/([^/.#]+?)(?:\.git)?(?:[#/].*)?$/)
+    if (m) return 'github:' + m[1] + '/' + m[2]
+  } catch {
+    // 读不到 package.json 就当推不出来
+  }
+  return null
+}
+
+function deriveInstall(name, declared, profileDir) {
   const spec = String(declared || '')
   if (spec.startsWith('github:')) return { type: 'github', spec }
   if (spec.startsWith('git+') || spec.startsWith('git@')) return { type: 'git', spec: spec.split('#')[0] }
-  if (spec.startsWith('file:') || spec.startsWith('link:')) return { type: 'path', spec }
+  if (spec.startsWith('file:') || spec.startsWith('link:')) {
+    // 本地 link 装不到别的设备：能推出 GitHub 源就换成 github:，否则保留原样并靠 note 说明
+    const target = spec.replace(/^(?:file:|link:)/, '')
+    const dir = path.resolve(profileDir || '.', target)
+    const gh = githubFromDir(dir)
+    if (gh) return { type: 'github', spec: gh }
+    return { type: 'path', spec }
+  }
   if (/^https?:\/\//.test(spec)) return { type: 'tarball', spec, frozen: true }
   return { type: 'npm', spec: name + '@latest' }
 }
@@ -152,8 +172,12 @@ function readDshVersion(profileDir) {
 }
 
 function buildEntry(profileDir, name, declared, prior, bundles, stamp) {
-  const install = (prior && prior.install) || deriveInstall(name, declared)
-  const host = (prior && prior.host) || hostOf(install)
+  const derived = deriveInstall(name, declared, profileDir)
+  const priorInstall = prior && prior.install
+  // 手写 install 优先；但如果旧条目是本机路径而这次能推出可移植的源，就升级它
+  const install = priorInstall && !(priorInstall.type === 'path' && derived.type !== 'path') ? priorInstall : derived
+  // host 由 install 推导；只有本机路径源（推导不出 host）才沿用旧值
+  const host = install.type === 'path' && prior && prior.host ? prior.host : hostOf(install)
   const installed = readInstalledPkg(profileDir, name)
   const version = (installed && installed.version) || null
   const entry = {

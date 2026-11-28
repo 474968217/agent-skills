@@ -1,24 +1,8 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-11-22T13:04:02+08:00",
+  "exportedAt": "2026-11-28T14:49:50+08:00",
   "profile": "desktop",
   "plugins": [
-    {
-      "name": "@changfenhuang/dsh-annotation",
-      "title": "DSH Web selection-annotation plugin: select assistant text, annotate (optional), and press Enter to send the annotation block with your message — the model replies to each annotation by number, with hoverable chips in the reply.",
-      "note": "",
-      "install": {
-        "type": "npm",
-        "spec": "@changfenhuang/dsh-annotation@latest"
-      },
-      "network": "public",
-      "host": "registry.npmjs.org",
-      "enabledHint": false,
-      "lastVerified": {
-        "version": "1.4.11",
-        "at": "2026-11-22T13:04:02+08:00"
-      }
-    },
     {
       "name": "@deepseek-ai/dsh-subagent-codex",
       "title": "One-shot Codex subagent provider over the official app-server protocol",
@@ -29,10 +13,10 @@
       },
       "network": "public",
       "host": "registry.npmjs.org",
-      "enabledHint": true,
+      "enabledHint": false,
       "lastVerified": {
-        "version": "0.2.2-rc.5",
-        "at": "2026-11-22T13:04:02+08:00"
+        "version": "0.2.3-alpha.2",
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -47,8 +31,8 @@
       "host": "registry.npmjs.org",
       "enabledHint": true,
       "lastVerified": {
-        "version": "0.4.23",
-        "at": "2026-11-22T13:04:02+08:00"
+        "version": "0.4.24",
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -64,39 +48,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.4.19",
-        "at": "2026-11-22T13:04:02+08:00"
-      }
-    },
-    {
-      "name": "@linxin666/dsh-client-ui-task-board",
-      "title": "Host-authoritative task board for the DSH Web GUI with real session execution, Host cron scheduling, and optional cross-platform idle-sleep protection; mounted without DSH source changes.",
-      "note": "",
-      "install": {
-        "type": "npm",
-        "spec": "@linxin666/dsh-client-ui-task-board@latest"
-      },
-      "network": "public",
-      "host": "registry.npmjs.org",
-      "enabledHint": true,
-      "lastVerified": {
-        "version": "0.4.19",
-        "at": "2026-11-22T13:04:02+08:00"
-      }
-    },
-    {
-      "name": "@ltao0829/dsh-task-notify",
-      "title": "Task-completion reminder for DeepSeek Harness 0.2: in-page toast, OS notification, and sound when an agent turn or background job finishes",
-      "note": "",
-      "install": {
-        "type": "npm",
-        "spec": "@ltao0829/dsh-task-notify@latest"
-      },
-      "network": "public",
-      "host": "registry.npmjs.org",
-      "enabledHint": true,
-      "lastVerified": {
-        "version": "0.3.0",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -112,7 +64,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "1.3.0",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -128,7 +80,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "5.10.0",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -144,7 +96,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "2.4.48",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -160,7 +112,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.1.216",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -176,7 +128,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.3.5",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -192,7 +144,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.32.1",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -208,7 +160,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.14.4",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -224,7 +176,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.83.1",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -239,8 +191,8 @@
       "host": "git.huya.info",
       "enabledHint": true,
       "lastVerified": {
-        "version": "0.1.0",
-        "at": "2026-11-22T13:04:02+08:00"
+        "version": "0.7.2",
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -256,7 +208,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.3.3",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -273,7 +225,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.12.24",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -289,7 +241,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "0.3.0",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -305,23 +257,7 @@
       "enabledHint": true,
       "lastVerified": {
         "version": "2.4.0",
-        "at": "2026-11-22T13:04:02+08:00"
-      }
-    },
-    {
-      "name": "dsh-sidenote",
-      "title": "Follow the tangent. Keep the thread. Annotate, explore on the side, and bring answers back to DeepSeek Harness. / 思路可以分岔，主线始终向前。划选注释、侧边追问，再把结论带回正在推进的任务。",
-      "note": "",
-      "install": {
-        "type": "npm",
-        "spec": "dsh-sidenote@latest"
-      },
-      "network": "public",
-      "host": "registry.npmjs.org",
-      "enabledHint": true,
-      "lastVerified": {
-        "version": "0.8.7",
-        "at": "2026-11-22T13:04:02+08:00"
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -336,8 +272,8 @@
       "host": "registry.npmjs.org",
       "enabledHint": true,
       "lastVerified": {
-        "version": "1.73.23",
-        "at": "2026-11-22T13:04:02+08:00"
+        "version": "1.80.0",
+        "at": "2026-11-28T14:49:50+08:00"
       }
     },
     {
@@ -352,8 +288,24 @@
       "host": "github.com",
       "enabledHint": true,
       "lastVerified": {
-        "version": "3.3.0",
-        "at": "2026-11-22T13:04:02+08:00"
+        "version": "3.5.0",
+        "at": "2026-11-28T14:49:50+08:00"
+      }
+    },
+    {
+      "name": "dsh-prompt-template",
+      "title": "Prompt templates for DeepSeek Harness Web: pick a saved prompt beside the composer and insert it at the caret.",
+      "note": "",
+      "install": {
+        "type": "github",
+        "spec": "github:474968217/dsh-prompt-template"
+      },
+      "network": "public",
+      "host": "github.com",
+      "enabledHint": true,
+      "lastVerified": {
+        "version": "0.1.0",
+        "at": "2026-11-28T14:49:50+08:00"
       }
     }
   ]

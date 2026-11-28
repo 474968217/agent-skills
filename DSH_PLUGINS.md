@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/export-dsh-plugins.mjs` 生成，**不要手改**；要改内容请改 `dsh-plugins.json` 后重新生成。
 
-从 `desktop` profile 导出（2026-11-22 13:04:02+08:00），共 **22** 个插件，其中内网插件 2 个。
+从 `desktop` profile 导出（2026-11-28 14:49:50+08:00），共 **19** 个插件，其中内网插件 2 个。
 
 每个插件是做什么的，见 `dsh-plugins.json` 的 `title` 字段。
 
@@ -35,12 +35,9 @@
 
 | 插件 | 安装地址 | 网络 | 本机启用 | 备注 |
 |------|---------|------|---------|------|
-| <code>@changfenhuang/dsh-annotation</code> | <code>@changfenhuang/dsh-annotation@latest</code> | 公网 | — |  |
-| <code>@deepseek-ai/dsh-subagent-codex</code> | <code>@deepseek-ai/dsh-subagent-codex@latest</code> | 公网 | ✅ |  |
+| <code>@deepseek-ai/dsh-subagent-codex</code> | <code>@deepseek-ai/dsh-subagent-codex@latest</code> | 公网 | — |  |
 | <code>@dsh-market/plugin</code> | <code>@dsh-market/plugin@latest</code> | 公网 | ✅ |  |
 | <code>@linxin666/dsh-client-ui-skill-explorer</code> | <code>@linxin666/dsh-client-ui-skill-explorer@latest</code> | 公网 | ✅ |  |
-| <code>@linxin666/dsh-client-ui-task-board</code> | <code>@linxin666/dsh-client-ui-task-board@latest</code> | 公网 | ✅ |  |
-| <code>@ltao0829/dsh-task-notify</code> | <code>@ltao0829/dsh-task-notify@latest</code> | 公网 | ✅ |  |
 | <code>@michengai/dsh-agency-agents</code> | <code>@michengai/dsh-agency-agents@latest</code> | 公网 | ✅ |  |
 | <code>@xmanrui/dsh-im</code> | <code>@xmanrui/dsh-im@latest</code> | 公网 | ✅ |  |
 | <code>@zhangfengshun/dsh-remote-ssh</code> | <code>@zhangfengshun/dsh-remote-ssh@latest</code> | 公网 | ✅ |  |
@@ -54,9 +51,9 @@
 | <code>dsh-m</code> | <code>dsh-m@latest</code><br><sub>registry: https://npm.huya.com/</sub> | 内网 | ✅ | 公司 registry 上的 latest（0.12.24），不在 npmjs |
 | <code>dsh-ops</code> | <code>dsh-ops@latest</code> | 公网 | ✅ |  |
 | <code>dsh-plugin</code> | <code>dsh-plugin@latest</code> | 公网 | ✅ |  |
-| <code>dsh-sidenote</code> | <code>dsh-sidenote@latest</code> | 公网 | ✅ |  |
 | <code>dshmarket</code> | <code>dshmarket@latest</code> | 公网 | ✅ |  |
 | <code>huashu-design</code> | <code>github:alchaincyf/huashu-design</code> | 公网 | ✅ | GitHub 源码直装 |
+| <code>dsh-prompt-template</code> | <code>github:474968217/dsh-prompt-template</code> | 公网 | ✅ | GitHub 源码直装 |
 
 ## 四、内网插件
 
