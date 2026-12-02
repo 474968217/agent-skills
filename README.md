@@ -31,7 +31,7 @@
 | [task-summary](task-summary/) | 任务完成后的总结与资产沉淀："总结一下"、"收尾"、"这个阶段做完了" |
 | [skill-creator](skill-creator/) | 创建、优化、评估 skill |
 | [karpathy-guidelines](karpathy-guidelines/) | 写代码时的行为准则：避免过度设计、只做必须的修改 |
-| [subagent-orchestration](subagent-orchestration/) | 多 subagent 团队协作：说"团队""分工""并行"即触发，管拆分、派单、复用上下文与集成验收 |
+| [subagent-orchestration](subagent-orchestration/) | 多 subagent 团队协作：说"团队""分工""并行"即触发，管拆分、满载派单、只读任务冗余交叉验证、复用上下文与集成验收 |
 
 ### 架构与设计评审
 
