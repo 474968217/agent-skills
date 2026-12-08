@@ -39,6 +39,7 @@
 |------|---------|
 | [grilling](grilling/) | 共享访谈规则：每轮询问可决定的问题，给出建议并等待用户回答 |
 | [grill-with-docs](grill-with-docs/) | 结合项目文档的方案评审，评审同时更新 CONTEXT.md / ADR |
+| [decision-ledger](decision-ledger/) | grilling/评审之后收口共识：把拍板记录提炼成自主决策规范，落盘到 AGENTS.md / CLAUDE.md |
 | [project-context-builder](project-context-builder/) | 项目文档体系建设：初始化、深入分析、增量更新、健康检查、代码同步 |
 
 `grilling` 保留上游核心技能，来源：[mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling)；本次同步基于提交 `59db609eb1e18aaf59b63284d0e52255aff0c63c`。
